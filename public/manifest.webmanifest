@@ -1,0 +1,9 @@
+{
+  "name": "arsPOS",
+  "short_name": "arsPOS",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7fafb",
+  "theme_color": "#4aafd1",
+  "icons": []
+}

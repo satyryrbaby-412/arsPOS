@@ -1,0 +1,33 @@
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+[1mdiff --git a/package.json b/package.json[m
+[1mindex 3e25626..529e9ec 100644[m
+[1m--- a/package.json[m
+[1m+++ b/package.json[m
+[36m@@ -1,7 +1,7 @@[m
+ {[m
+   "name": "arspOS",[m
+   "private": true,[m
+[31m-  "version": "0.1.0",[m
+[32m+[m[32m  "version": "0.5.0",[m
+   "type": "module",[m
+   "scripts": {[m
+     "dev": "vite",[m
+[36m@@ -9,12 +9,14 @@[m
+     "preview": "vite preview"[m
+   },[m
+   "dependencies": {[m
+[32m+[m[32m    "@supabase/supabase-js": "^2.54.0",[m
+[32m+[m[32m    "lucide-react": "^0.468.0",[m
+[32m+[m[32m    "qrcode": "^1.5.4",[m
+     "react": "^19.1.1",[m
+[31m-    "react-dom": "^19.1.1",[m
+[31m-    "lucide-react": "^0.468.0"[m
+[32m+[m[32m    "react-dom": "^19.1.1"[m
+   },[m
+   "devDependencies": {[m
+     "@vitejs/plugin-react": "^5.0.2",[m
+     "vite": "^7.1.2"[m
+   }[m
+[31m-}[m
+\ No newline at end of file[m
+[32m+[m[32m}[m
